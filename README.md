@@ -43,6 +43,7 @@
 - [TablePlus](https://tableplus.com/) - A modern, native GUI tool for PostgreSQL and other databases.
 - [HeidiSQL](https://www.heidisql.com/) - A lightweight and fast database client for Windows, supporting PostgreSQL.
 - [OrcaQ](https://github.com/cin12211/orca-q) - Open-source database editor for PostgreSQL with ERD, schema diff, role and permission management, backup and restore, and an instance health dashboard.
+- [Pilotbase](https://pilotbase.pro) - Open-source database client for PostgreSQL with SQL editor, schema inspection, query tabs, and table management.
 
 ## Backup and Migration
 

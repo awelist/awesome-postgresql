@@ -67,7 +67,7 @@
 - [pgHero](https://github.com/ankane/pghero) - A performance monitoring tool for PostgreSQL.
 - [pgBadger](https://github.com/darold/pgbadger) - A fast log analyzer for PostgreSQL.
 - [PMM (Percona Monitoring and Management)](https://www.percona.com/software/database-tools/percona-monitoring-and-management) - A monitoring tool for PostgreSQL and other databases.
-
+- [Supabase PostgreSQL RLS Security Auditor](https://apify.com/hadj_studio/supabase-rls-security-auditor) - Automated PostgreSQL Row Level Security (RLS) policy & exposed anon-key auditor available as a live Apify Actor and Remote MCP Server ([GitHub](https://github.com/hadjsaidaissa8-ctrl/hadj-studio-automation-kit)).
 ## Replication and Clustering
 
 - [Streaming Replication](https://www.postgresql.org/docs/current/warm-standby.html) - The built-in streaming replication feature of PostgreSQL.

@@ -91,6 +91,7 @@
 - [Leetcode: PostgreSQL Problems](https://leetcode.com/problemset/all/?topicSlugs=postgresql) - Practice SQL queries with PostgreSQL challenges on Leetcode.
 - [The Art of PostgreSQL](https://theartofpostgresql.com/) - A blog with articles on advanced PostgreSQL techniques.
 - [Postgres Guide](https://postgresguide.com/) - A guide for developers to learn and use PostgreSQL effectively.
+- [PostgreSQL Support Dates](https://versiondude.net/support/postgresql) - Release, latest patch and end-of-life date of each PostgreSQL major version, with days left, to plan upgrades.
 
 ## Books
 

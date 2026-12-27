@@ -81,6 +81,7 @@
 
 - [ERAlchemy](https://github.com/Alexis-benoist/eralchemy) - A tool to generate Entity-Relationship (ER) diagrams from PostgreSQL databases.
 - [pgModeler](https://pgmodeler.io/) - An open-source database modeler for PostgreSQL.
+- [PostgreSQL ERD Generator](https://aidevplanner.com/tools/postgresql-erd-generator) - Free web tool to design multi-tenant PostgreSQL schemas with RLS policies, foreign keys and indexes; outputs copyable SQL.
 - [PostgreSQL Schema Design Guide](https://www.postgresql.org/docs/current/ddl.html) - Official PostgreSQL documentation on schema design.
 - [DBDiagram](https://dbdiagram.io/) - An online tool for visualizing database schemas, including PostgreSQL.
 
